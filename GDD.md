@@ -1,12 +1,12 @@
 # <Nome do Jogo>
 
 ## Summary
-[1. Histórico de Revisão]
-[2. Introdução]   
-[3. Visão do Jogo]
-[4. História]  
-[5. Gameplay]  
-[6. Personagens]
+[1. Histórico de Revisão]  
+[2. Introdução]      
+[3. Visão do Jogo]  
+[4. História]    
+[5. Gameplay]    
+[6. Personagens]  
 [7. Mundo do Jogo]   
 
 
