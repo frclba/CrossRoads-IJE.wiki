@@ -10,8 +10,10 @@
 [7. Mundo do Jogo]   
 
 
-   
-## 1. Histórico de Revisçao
+***
+
+
+## 1. Histórico de Revisão
 
 
 ## 2. Introdução   
@@ -19,7 +21,7 @@
 ## 3. Visão do Jogo   
 
 ### 3.1 Game Logline
-<Aqui é uma frase que descreva o jogo>
+A aventura de Gryth e o controle do Fogo
 
 ### 3.2 Descrição
 
