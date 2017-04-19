@@ -17,13 +17,14 @@
 
 
 ## 2. Introdução   
-
+CrossRoads consiste de uma Engine e Jogo. Construido por meio de lógicas implementadas através de referencias, principalmente do site [LazyFoo](layzefoo.net). Tem como arquitetura um jogo de plataforma, em 2D. 
 ## 3. Visão do Jogo   
 
 ### 3.1 Game Logline
 Um jogo de ação no estilo arcade, com objetivo de passar por várias fases derrotando monstros e chefões, até o final da aventura.
 
 ### 3.2 Descrição
+3 estágios em cada Fase. Nos dois primeiros estágios, o jogador enfrentará hordas de inimigos, no formato hack'n slash. Quando matar o ultimo do segundo estágio, terá direito a enfrentar o Boss da fase. E caso bem sucedido, progredir em sua jornada.
 
 ## 4. História
 
