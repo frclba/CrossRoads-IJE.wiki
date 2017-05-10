@@ -38,7 +38,7 @@ O jogador precisa passar pelos vários estágios de uma fase, derrotando as hord
 
 ### 5.2 Controles  
 
-O jogador poderá se movimentar e pular usando os direcionais do teclado ( e talvez o joystick ), realizar ataques leves porém rápidos usando a tecla "Z" , e ataques lentos porém fortes usando a tecla "X". Dependendo da arma que estiver utilizando, o personagem possuirá ataques diferentes que se diferenciam por ser ranged, meele, etc.
+O jogador poderá se movimentar e pular usando os direcionais do teclado ( e talvez o joystick ), realizar ataquesusando a tecla "SPACE" . Dependendo da arma que estiver utilizando, o personagem possuirá ataques diferentes que se diferenciam por ser ranged, meele, etc.
 
 ### 5.3 Regras
 
